@@ -1,0 +1,252 @@
+@font-face {
+  font-family: 'Pluto';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/PlutoRegular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+    font-family: 'Pluto';
+    src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/PlutoBold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+  font-family: 'Pluto';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/PlutoCondMedium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Myriad Pro';
+  src: url('https://dq40mn20rnss1.cloudfront.net/fonts/Myriad+Pro+Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: light;
+  font-display: swap;
+}
+@font-face {
+    font-family: 'Myriad Pro';
+    src: url('https://d3j6ngx7p7lglj.cloudfront.net/global/fonts/Myriad-Pro-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+  font-family: 'Myriad Pro';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Myriad-Pro-SemiBold.otf?v=1758551861') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Myriad Pro';
+  src: url('https://d3j6ngx7p7lglj.cloudfront.net/global/fonts/Myriad-Pro-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Myriad Pro';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Myriad-Pro-Black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Roboto-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Roboto-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Roboto';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Roboto-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Roboto';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Roboto-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Roboto';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Roboto-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Inter-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Inter-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Inter-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Inter-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Inter-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Fustat';
+  src: url('https://d3j6ngx7p7lglj.cloudfront.net/global/fonts/fustat-latin-400-normal.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Fustat';
+  src: url('https://d3j6ngx7p7lglj.cloudfront.net/global/fonts/fustat-latin-500-normal.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Fustat';
+  src: url('https://d3j6ngx7p7lglj.cloudfront.net/global/fonts/fustat-latin-600-normal.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Fustat';
+  src: url('https://d3j6ngx7p7lglj.cloudfront.net/global/fonts/fustat-latin-700-normal.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Poppins-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Poppins-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Poppins-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Poppins-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Be Vietnam';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/BeVietnamPro-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Fast Hand';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/Fasthand-Regular.ttf?v=1758551861') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Herr Von Muellerhoff';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/HerrVonMuellerhoff-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bebas Neue';
+  src: url('https://cdn.shopify.com/s/files/1/0743/3850/0857/files/BebasNeue-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Quiche Display";
+  src: url('https://d3j6ngx7p7lglj.cloudfront.net/global/fonts/quiche-display-bold.ttf');
+  font-weight: 700;
+  font-style: normal;
+}
+.font-bebas {
+  font-family: 'Bebas Neue', sans-serif;
+}
+.font-inter {
+  font-family: 'Inter', sans-serif;
+}
+.font-roboto {
+  font-family: 'Roboto', sans-serif;
+}
+.font-myriad-pro {
+  font-family: 'Myriad Pro', sans-serif;
+}
+.font-fustat {
+  font-family: 'Fustat', sans-serif;
+}
+.text-fustat {
+  font-family: 'Fustat', 'sans-serif';
+}
+.font-poppins {
+  font-family: 'Poppins', sans-serif;
+}
+.font-bevietnam {
+  font-family: 'Be Vietnam', sans-serif;
+}
+.font-herrvon {
+  font-family: 'Herr Von Muellerhoff', cursive;
+}
+.font-fasthand {
+  font-family: 'Fast Hand', cursive;
+}
+.font-quiche {
+  font-family: 'Quiche Display', sans-serif;
+}
